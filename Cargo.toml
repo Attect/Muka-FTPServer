@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 authors = ["Attect <attect@muka.app>"]
 description = "一个简单但可配置的 FTP/FTPS 服务器"
-license = "MIT"
+license-file = "LICENSE"
 repository = "https://github.com/Attect/Muka-FTPServer.git"
 homepage = "https://muka.cool/ftp-server"
 
